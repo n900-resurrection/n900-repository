@@ -20,6 +20,28 @@ Description: A client for an Audiobookshelf server (touch window and terminal): 
  Start with: abs-cli login http://server:13378/audiobookshelf USER. Python only, the standard library, no other dependencies. MIT.
 Xb-Maemo-Display-Name: Audiobookshelf client
 
+Package: abs-client
+Version: 0.6.1-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 188
+Depends: python3.11, python3-hildonlite (>= 0.5.0), cmus, screen
+Filename: pool/main/abs-client/abs-client_0.6.1-1maemo1_armel.deb
+Size: 49056
+MD5sum: ac4a2240ee415e2127f634a93208eb5a
+SHA1: a599b6366c811be125123696ace911096d5d1ebe
+SHA256: 69a365f229f9f7e821de346535e2be8a22186b40fc703a4865f8af976c40bdd0
+Section: user/multimedia
+Priority: optional
+Description: A client for an Audiobookshelf server (touch window and terminal): browse, listen, download, keep the position in sync
+ Audiobooks (a touch window in the menu) and abs-cli (the terminal) log in to your Audiobookshelf server (the token is kept in ~/.config/abs-client/config.json with mode 600, the password is not),
+ lists and searches the libraries, shows what you are listening to and plays a book with cmus: the files of the book are downloaded to the memory card
+ (MyDocs/Audiobooks/author/title, with the cover, visible in the file manager; the next file is fetched while you listen) and abs-cli download keeps a whole
+ book for later without the network. The position is reported to the server every minute and when you stop, so you continue where you left off on any
+ device. Books made of several files are one book with one position.
+ Start with: abs-cli login http://server:13378/audiobookshelf USER. Python only, the standard library, no other dependencies. MIT.
+Xb-Maemo-Display-Name: Audiobookshelf client
+
 Package: abuse
 Version: 0.9.1-1maemo2
 Architecture: armel
@@ -3145,6 +3167,26 @@ Section: user/utilities
 Priority: optional
 Description: Module for gothi: control the FM transmitter
  Adds three entries to gothi (restart gothi after the installation): FM transmitter (one screen: on/off with ON AIR, the frequency with Left and Right in 100 kHz steps, the station name), FM station name and FM radio text (RDS, typed on the keyboard).
+ Safeguards: every start asks for a confirmation, and an automatic switch-off (30 minutes, changeable) runs even when gothi is closed. It uses fmtx_client of the package fmtx-middleware and does not increase the transmitter power.
+ Transmit only where it is allowed: the frequency range that the phone reports is a limit of the hardware, not a permission.
+ Upstream: https://github.com/n900-resurrection/nokia-n900-apps
+Xb-Maemo-Display-Name: gothi: FM transmitter
+
+Package: gothi-fmtx
+Version: 0.3.0-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 108
+Depends: gothi (>= 0.9.0), fmtx-middleware, python3.11, n900-fmrx-enabler
+Filename: pool/main/gothi-fmtx/gothi-fmtx_0.3.0-1maemo1_armel.deb
+Size: 39154
+MD5sum: fba2e8408c052ef1b91fb675303cc0b8
+SHA1: ce2975836a4a76394664c0fa54c328cb4503e5a7
+SHA256: 7f8f7280a4a1bfdda4324b76743deb4bb05fd9cf9a1ddd5c3a3d9f55df50bc7a
+Section: user/utilities
+Priority: optional
+Description: Module for gothi: control the FM transmitter, find a free FM channel with the receiver
+ Adds five entries to gothi (restart gothi after the installation): FM transmitter (one screen: on/off with ON AIR, the frequency with Left and Right in 100 kHz steps, the station name), FM station name and FM radio text (RDS, typed on the keyboard), FM free channel (the receiver listens on every channel and shows where nothing is heard, so the transmitter is clean there; the headset is the antenna; it never transmits; the result is saved) and FM use free channel (sets the transmitter to the next saved free channel, it stays off). The same is the command fm-scan.
  Safeguards: every start asks for a confirmation, and an automatic switch-off (30 minutes, changeable) runs even when gothi is closed. It uses fmtx_client of the package fmtx-middleware and does not increase the transmitter power.
  Transmit only where it is allowed: the frequency range that the phone reports is a limit of the hardware, not a permission.
  Upstream: https://github.com/n900-resurrection/nokia-n900-apps
