@@ -2,16 +2,16 @@ Origin: N900 community packages
 Label: N900
 Suite: fremantle
 Codename: fremantle
-Date: Sun, 29 Nov 2026 16:31:56 +0000
+Date: Sun, 29 Nov 2026 20:24:09 +0000
 Architectures: armel
 Components: main
 Description: Modern software for the Nokia N900 (Maemo 5)
 MD5Sum:
- afd5b0cbe2b6959e98bd34b8ea30149e           575165 main/binary-armel/Packages
- fbd07e0eafdbcc6d2e6873696d64490e           322375 main/binary-armel/Packages.gz
+ c0423a86cc85c052292e74194048248f           581036 main/binary-armel/Packages
+ 0f0b6e354f6de4886a1742d3eb8aa906           322857 main/binary-armel/Packages.gz
 SHA1:
- beba7a0b95d1b31bb91bbcd89dd41bdd08247123           575165 main/binary-armel/Packages
- d9d5811cff7f09fb1c6f849607553bebac7bdfba           322375 main/binary-armel/Packages.gz
+ b9d7ff32f152d12f55aa8ab67190c80349fca597           581036 main/binary-armel/Packages
+ b30dd9f11f8124f90bb79da1d339f37e40ff6e9a           322857 main/binary-armel/Packages.gz
 SHA256:
- 7f7d39564247ebb24c46f19ea1a52938990c666da5e19b50bdfdc5a83463d2dd           575165 main/binary-armel/Packages
- 1ddb2913ad18add6b3fcc1fd838c0453ba791412d2eacaeb3cfa2b1f77ee32b3           322375 main/binary-armel/Packages.gz
+ 9b63089485598b45a4315ad0f3ff55333d5077e00ce1df04cf7f9c1eac99ddb0           581036 main/binary-armel/Packages
+ 18a8baae069216c39b33f30d333b641be1310bf65b9ea098b0708825ee7d01ba           322857 main/binary-armel/Packages.gz
