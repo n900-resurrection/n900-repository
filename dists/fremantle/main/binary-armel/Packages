@@ -1,3 +1,25 @@
+Package: abs-client
+Version: 0.5.0-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 184
+Depends: python3.11, python3-hildonlite (>= 0.5.0), cmus, screen
+Filename: pool/main/abs-client/abs-client_0.5.0-1maemo1_armel.deb
+Size: 47352
+MD5sum: 623a66925b2a7099107fd8be938c03c7
+SHA1: 5d6eceaa8208192fef05533dee06b0cde389a76d
+SHA256: 1308721b8dd26082cef91ad98cf1a8166cba2d33a09de102af93ae6d5bc3ed64
+Section: user/multimedia
+Priority: optional
+Description: A client for an Audiobookshelf server (touch window and terminal): browse, listen, download, keep the position in sync
+ Audiobooks (a touch window in the menu) and abs-cli (the terminal) log in to your Audiobookshelf server (the token is kept in ~/.config/abs-client/config.json with mode 600, the password is not),
+ lists and searches the libraries, shows what you are listening to and plays a book with cmus: the files of the book are downloaded to the memory card
+ (MyDocs/Audiobooks/author/title, with the cover, visible in the file manager; the next file is fetched while you listen) and abs-cli download keeps a whole
+ book for later without the network. The position is reported to the server every minute and when you stop, so you continue where you left off on any
+ device. Books made of several files are one book with one position.
+ Start with: abs-cli login http://server:13378/audiobookshelf USER. Python only, the standard library, no other dependencies. MIT.
+Xb-Maemo-Display-Name: Audiobookshelf client
+
 Package: abuse
 Version: 0.9.1-1maemo2
 Architecture: armel
@@ -4443,6 +4465,29 @@ Xb-Maemo-Icon-26:
  e2CI2U5dqPeJ0Ael+gkf3/mqffXVsQGvyDfkW0AZVSIJsBNNItADizwJYoGYKgbrASN+8Gp61ej5
  RwhdqOMKvr0uxKzR17rET1t794Q4LlY/5Tx6y146G+L5nJ874tVVR86O3J6BnQ6Fcv2dbULHM1Zk
  iP+zz1gH9Nwdz1jf/BH/f3lo/Cel+LHJOK94FgAAAABJRU5ErkJggg==
+
+Package: llm-chat
+Version: 0.1.0-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 104
+Depends: python3.11, python3-hildonlite (>= 0.5.0)
+Filename: pool/main/llm-chat/llm-chat_0.1.0-1maemo1_armel.deb
+Size: 29286
+MD5sum: 910d18c38c412ccbd3f0035f9240b7f2
+SHA1: 82343cfed20a311531cec3a6bd71a70efea5f31c
+SHA256: ffb98b6537258efed37cd9a244ecda2f807031f2996247d7967fc65998712122
+Section: user/network
+Priority: optional
+Description: A chat with a language model (OpenAI-compatible servers, Anthropic): a touch window and a terminal client, streamed answers, conversations kept offline
+ LLM Chat (a touch window in the menu) and llm-cli (the terminal) talk to a language model through its API. Two kinds of API are supported: OpenAI-compatible
+ (OpenAI, Z.AI, OpenRouter, Groq, and Ollama or llama.cpp on your own network) and Anthropic. You keep several profiles (an address, a model and a key) and switch
+ between them. Answers appear as they arrive and can be cancelled; the conversations, the unsent drafts and the settings stay on the phone, and a conversation
+ can be exported as a text file to MyDocs/LLMChat. The system prompt asks for plain text, because the phone cannot show Markdown, tables or emoji (it can be turned off).
+ The keys are kept in ~/.config/llm-chat/config.json with mode 600. Python only, the standard library, no other dependencies. MIT.
+ Inspired by n900-zai-chat by alexex1993.
+ Start with: llm-cli add NAME --preset openai (or anthropic, zai, ollama), then llm-cli chat, or open LLM Chat from the menu.
+Xb-Maemo-Display-Name: LLM Chat
 
 Package: maeshare
 Version: 1.0.0
