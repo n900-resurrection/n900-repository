@@ -958,6 +958,25 @@ Xb-Maemo-Icon-26:
  wKIblHcTlJWk8Rez9ZJr1Pfma/RDkqG6wTucLeirEY4YkLfw+9Zd9dl9SLJmZrePHqvcoR0aE34q
  x1i5et43zgdvFMv/y0HjfwBkQVLT/XwBSAAAAABJRU5ErkJggg==
 
+Package: arp-scan
+Version: 1.10.0-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream arp-scan by Roy Hills)
+Installed-Size: 1716
+Depends: libc6 (>= 2.5)
+Filename: pool/main/arp-scan/arp-scan_1.10.0-1maemo1_armel.deb
+Size: 656976
+MD5sum: 5fd9863d875ca627f46b43b6f6622ab0
+SHA1: 343026c9964afad71cd9f873e1471e9301abfbaf
+SHA256: d660b8c1b46a1bc4a3297a896e669127159ba3e645afc649316c895a4b1b6413
+Section: user/network
+Priority: optional
+Description: arp-scan 1.10.0: find the devices of the local network
+ arp-scan asks every address of the local network by ARP and lists who answers, with the maker of the network card. Needs root: arp-scan -I wlan0 --localnet
+ Use it only on networks you manage or are allowed to test.
+ Upstream: https://github.com/royhills/arp-scan
+Xb-Maemo-Display-Name: arp-scan
+
 Package: bash5
 Version: 5.3-1maemo1
 Architecture: armel
@@ -2442,6 +2461,25 @@ Xb-Maemo-Icon-26:
  OV8amHnlbSyJ41dfoqZiEvGg7qtbq5+Cmn/unFKdC0TyDJ8CmIaIEnXcASJKxJohJ88JuUu1sczD
  fM6Z/uAZG1zDRqORaxZcWDibewEJbBI6nt8ItituNP4HpvO7NL6ta8oAAAAASUVORK5CYII=
 
+Package: drill
+Version: 1.8.4-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream drill by NLnet Labs)
+Installed-Size: 2836
+Depends: libc6 (>= 2.5)
+Filename: pool/main/drill/drill_1.8.4-1maemo1_armel.deb
+Size: 1404768
+MD5sum: 18df0104214f87927b8448095b6ce1bf
+SHA1: da5cfef8b95cb2ea35cb9d559a359761eea1a63a
+SHA256: b9a9020863e2d7966637856e2c239afdd91b1d2470d74a28f733dae6a5865a1e
+Section: user/network
+Priority: optional
+Description: drill 1.8.4: DNS queries like dig (from ldns)
+ drill asks a DNS server and shows the whole answer, with DNSSEC (-D) and tracing from the root (-T). A small replacement for dig.
+ Use it only on networks you manage or are allowed to test.
+ Upstream: https://nlnetlabs.nl/projects/ldns/
+Xb-Maemo-Display-Name: drill
+
 Package: fd
 Version: 10.5.2-1maemo1
 Architecture: armel
@@ -3882,6 +3920,44 @@ Xb-Maemo-Icon-26:
  QUCMhnM7yEuyq0whWDwqNigTZQJb1UOGalupeELZry4qSJbX5GTZUpsheouzIhTycjKTT++G/wcY
  PpGzEePFXwAAAABJRU5ErkJggg==
 
+Package: iftop
+Version: 1.0pre4-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream iftop by Paul Warren and Chris Lightfoot)
+Installed-Size: 252
+Depends: libc6 (>= 2.5), libncurses5 (>= 5.7)
+Filename: pool/main/iftop/iftop_1.0pre4-1maemo1_armel.deb
+Size: 117960
+MD5sum: 94908dc1978210f4bf490f7c74ea9e44
+SHA1: cde52c53007576f1169436cc7dff60fbcfaa3b81
+SHA256: 087aa9a8c316660cac80cead132eb5f34f6218c3a46e24dd4e8a4f22a6ed85f3
+Section: user/network
+Priority: optional
+Description: iftop 1.0pre4: who is moving the most data on an interface
+ iftop shows the connections of an interface sorted by the bandwidth they use, like top for the network. Needs root: iftop -i wlan0
+ Use it only on networks you manage or are allowed to test.
+ Upstream: https://www.ex-parrot.com/pdw/iftop/
+Xb-Maemo-Display-Name: iftop
+
+Package: iperf3
+Version: 3.19.1-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream iperf3 by ESnet)
+Installed-Size: 2736
+Depends: libc6 (>= 2.5)
+Filename: pool/main/iperf3/iperf3_3.19.1-1maemo1_armel.deb
+Size: 1352906
+MD5sum: 6e3849e48bbee1fe9a503184f2ddc3b5
+SHA1: e6bbd2fb640c656a99e3e44859e6ccc60743723a
+SHA256: 395b8a69fa753740c6be5ccd0dc1d0296a03203b9866241e77d0310516b82935
+Section: user/network
+Priority: optional
+Description: iperf3 3.19.1: measure the real throughput between two machines
+ iperf3 measures TCP and UDP throughput: run 'iperf3 -s' on one machine and 'iperf3 -c ADDRESS' on the other (-R for the other direction).
+ Use it only on networks you manage or are allowed to test.
+ Upstream: https://software.es.net/iperf/
+Xb-Maemo-Display-Name: iperf3
+
 Package: irssi
 Version: 1.4.5-1maemo1
 Architecture: armel
@@ -5139,6 +5215,25 @@ Xb-Maemo-Icon-26:
  9SWn3LDkWmpjpel+X+sPXovBfWw0arlmwIKB67nnEleRUGm4zWJrdaPxP4y+ZoyN6VUkAAAAAElF
  TkSuQmCC
 
+Package: mtr
+Version: 0.96-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream mtr by the mtr authors)
+Installed-Size: 116
+Depends: libc6 (>= 2.5), libncurses5 (>= 5.7)
+Filename: pool/main/mtr/mtr_0.96-1maemo1_armel.deb
+Size: 47914
+MD5sum: bbea7ff91261a111b8aa0bc2be21d5d3
+SHA1: 56955edb74834aefd7ed717ff08ba4f55f3926e8
+SHA256: ffcd39e9022a405a8c88ffa34cdd331fcb575d81c0a2acfb24ed9f38a5563f99
+Section: user/network
+Priority: optional
+Description: mtr 0.96: traceroute and ping in one
+ mtr shows every hop on the way to a host with its loss and latency, continuously. mtr-packet is installed setuid root (as ping is), so the normal user can run mtr.
+ Use it only on networks you manage or are allowed to test.
+ Upstream: https://github.com/traviscross/mtr
+Xb-Maemo-Display-Name: mtr
+
 Package: mutt
 Version: 2.4.3-1maemo1
 Architecture: armel
@@ -5502,6 +5597,43 @@ Xb-Maemo-Icon-26:
  2x5Ter0Uqi7rwgqriCGGmBUeWSKL5bHMGXr/lTbWjwDItuekgRMJtbGK7YJDbaz3NVfvseu+0oi7
  8rz/m0bjXM0U+9MovtQ+LMlOGKxGY71ma4HmqYWanW+EEkONxn8CMU5mI79iKNoAAAAASUVORK5C
  YII=
+
+Package: netinfo
+Version: 0.1.0-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 12
+Depends: python3.11
+Filename: pool/main/netinfo/netinfo_0.1.0-1maemo1_armel.deb
+Size: 3120
+MD5sum: d7daf4d6b6962dc36f9a7f53c8901074
+SHA1: dbe402d920f04166e567ef1ca61caf0b32d3779d
+SHA256: 16aa352f1e8d6512cb4a14af52a188bfd887a249fef6b711d829a64991cb6bac
+Section: user/network
+Priority: optional
+Description: The network of the phone on one screen: addresses, gateway, DNS, Wi-Fi signal, public address
+ netinfo prints the addresses of the interfaces, the gateway, the DNS servers of the network, the Wi-Fi network with its channel and signal, and with --public the address under which the internet sees you (it asks https://api.ipify.org for it; without --public nothing leaves the phone). The Wi-Fi key is never shown.
+ In gothi it appears as the module Network info, which also asks for the public address.
+Xb-Maemo-Display-Name: netinfo
+
+Package: nmap7
+Version: 7.98-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream nmap by the Nmap project)
+Installed-Size: 39456
+Depends: libc6 (>= 2.5)
+Filename: pool/main/nmap7/nmap7_7.98-1maemo1_armel.deb
+Size: 12525378
+MD5sum: 31b1d6502fbdec53b679aff1aa973ad3
+SHA1: c5c91102480fbffef8d176d127e213fe96fa9268
+SHA256: 316cdf22cf69edaf21ebd8545e821672e4204b6c5cb0dd5827fa0edf5c6ace0e
+Section: user/network
+Priority: optional
+Description: nmap 7.98: network and port scanner (nmap7, ncat7, nping7)
+ A current nmap with its scripts, service detection and TLS (OpenSSL 3), installed next to the nmap 5.50 of the phone: the commands are nmap7, ncat7 and nping7.
+ Raw scans need root. Use it only on networks you manage or are allowed to test.
+ Upstream: https://nmap.org
+Xb-Maemo-Display-Name: nmap 7
 
 Package: notpipe-hildon
 Version: 0.1-1maemo5
@@ -5932,6 +6064,72 @@ Description: OpenSSH 10.6p2 client and server (modern ciphers, OpenSSL 3), repla
  Install it only after the server was tried with openssh-switch (trial, then confirm): it needs your public key in /home/user/.ssh/authorized_keys or /root/.ssh/authorized_keys, because passwords are refused.
  Client: ssh, scp, sftp, ssh-keygen, ssh-add, ssh-agent (ed25519 keys, modern key exchange, works with current servers). Server: the upstart job sshd on port 22, keys only, root only with a key (see /opt/openssh/etc/sshd_config).
  The sandbox of sshd is the rlimit one (the 2.6.28 kernel has no seccomp filter); not included: ssh-keyscan, ssh-copy-id.
+Xb-Maemo-Display-Name: OpenSSH 10.6p2
+Xb-Maemo-Icon-26:
+ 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
+ rkJggg==
+
+Package: openssh
+Version: 1:10.6p2-1maemo8
+Architecture: armel
+Maintainer: elPytel (build of upstream OpenSSH by the OpenBSD project)
+Installed-Size: 28284
+Depends: libc6 (>= 2.5)
+Conflicts: openssh-client, openssh-server, openssh-common
+Replaces: openssh-client, openssh-server, openssh-common
+Provides: openssh-client, openssh-server, openssh-common
+Filename: pool/main/openssh/openssh_10.6p2-1maemo8_armel.deb
+Size: 13137106
+MD5sum: 04e7457f38a20af5b8cff47e658e088f
+SHA1: 62a990aa1dd8c541166eed9dd8b52a30ce001712
+SHA256: 55df6667f92e7913ed9f7d6d5d89dac596d98b588a03b179e4311173fcba76ea
+Section: user/network
+Priority: optional
+Description: OpenSSH 10.6p2 client and server (modern ciphers, OpenSSL 3), replaces the system OpenSSH 5.1
+ OpenSSH 10.6p2 portable for Maemo 5 with a private static OpenSSL 3 and zlib, installed in /opt/openssh. It REPLACES the system OpenSSH 5.1 (openssh-client, openssh-server, openssh-common are removed when it is installed).
+ Install it only after the server was tried with openssh-switch (trial, then confirm): it needs your public key in /home/user/.ssh/authorized_keys or /root/.ssh/authorized_keys, because passwords are refused.
+ Client: ssh, scp, sftp, ssh-keygen, ssh-add, ssh-agent, ssh-keyscan, ssh-copy-id (ed25519 keys, modern key exchange, works with current servers). Server: the upstart job sshd on port 22, keys only, root only with a key (see /opt/openssh/etc/sshd_config).
+ The sandbox of sshd is the rlimit one (the 2.6.28 kernel has no seccomp filter).
 Xb-Maemo-Display-Name: OpenSSH 10.6p2
 Xb-Maemo-Icon-26:
  iVBORw0KGgoAAAANSUhEUgAAABoAAAAaEAYAAAD52pCNAAAAIGNIUk0AAHomAACAhAAA+gAAAIDo
@@ -7657,6 +7855,45 @@ Xb-Maemo-Icon-26:
  D0LuYmWsrYbuc/XBc2NwFQuN+loz4cREy9rzw58kNNw/EWyXXGj8L7o8cYKwEB8uAAAAAElFTkSu
  QmCC
 
+Package: snmpwalk
+Version: 5.9.4-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream net-snmp by the Net-SNMP developers)
+Installed-Size: 10944
+Depends: libc6 (>= 2.5)
+Filename: pool/main/snmpwalk/snmpwalk_5.9.4-1maemo1_armel.deb
+Size: 4811902
+MD5sum: 198d6a06310b631c2740c426c9a9ba11
+SHA1: 1baf18cb6b1065b99adbe75850e9e8e7d05b1827
+SHA256: 5508f012fa0757ce0fba10be91e432074603aaa7afa018487ea69d4a0a1677a0
+Section: user/network
+Priority: optional
+Description: net-snmp 5.9.4 client tools: snmpwalk, snmpget, snmpbulkwalk
+ Read the counters and settings of managed switches, routers and printers over SNMP v1, v2c and v3, with the standard MIB files. Client tools only, nothing listens.
+ Example: snmpwalk -v2c -c public ADDRESS system
+ Use it only on networks you manage or are allowed to test.
+ Upstream: http://www.net-snmp.org
+Xb-Maemo-Display-Name: snmpwalk
+
+Package: socat
+Version: 1.8.0.3-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream socat by Gerhard Rieger)
+Installed-Size: 3768
+Depends: libc6 (>= 2.5)
+Filename: pool/main/socat/socat_1.8.0.3-1maemo1_armel.deb
+Size: 1836642
+MD5sum: 73ee643b1b8234ca45568cfcc4e9f18f
+SHA1: 91f0a951de6f2670420c277d5a560490b086dc78
+SHA256: a9a4b6a66babebf6dd34bc68a9aeba7ebe255e2e2012b7fc61a59b259acbe7ca
+Section: user/network
+Priority: optional
+Description: socat 1.8.0.3: connect two data streams (TCP, UDP, TLS, serial, files)
+ socat relays between almost any two things: TCP and UDP ports, TLS (OpenSSL 3), Unix sockets, serial lines, files and programs.
+ Use it only on networks you manage or are allowed to test.
+ Upstream: http://www.dest-unreach.org/socat/
+Xb-Maemo-Display-Name: socat
+
 Package: stockfish
 Version: 11-1maemo1
 Architecture: armel
@@ -7735,6 +7972,25 @@ Xb-Maemo-Icon-26:
  8Vttl5gF5KpeXAL2aWdFCGgL7LUtGaCl+qdakgA7PxIM+uiyUj0U6IETD7dzU1CDYPQ1SZYP9+m4
  Zx9K22Dg2IdvY2n431W/GopZxIDq794jC6D8q2NzSr8DQpjMOgBzIUKFm54gQsXTZshpd4Tcg9pY
  5mku7VZ/8NYaPMFGo5FrFuxYuJ17PvMVCYnrPsH20I3GfwFCZGQm7tWSqgAAAABJRU5ErkJggg==
+
+Package: tcpdump
+Version: 4.99.5-1maemo1
+Architecture: armel
+Maintainer: elPytel (build of upstream tcpdump by the Tcpdump Group)
+Installed-Size: 1988
+Depends: libc6 (>= 2.5)
+Filename: pool/main/tcpdump/tcpdump_4.99.5-1maemo1_armel.deb
+Size: 886970
+MD5sum: 82a75af697faddd67e25d9b3c86693da
+SHA1: 24559d187ffef88f204eb4859fe00acc302a0083
+SHA256: 68db1363a4a875b256442e263ff8daa2fc9b963f5bea77c3e63ce5c1650cdb2c
+Section: user/network
+Priority: optional
+Description: tcpdump 4.99.5: capture and read network packets
+ tcpdump with a current libpcap built in: shows the packets of an interface and saves them as .pcap files that Wireshark opens. Capturing needs root.
+ Use it only on networks you manage or are allowed to test.
+ Upstream: https://www.tcpdump.org
+Xb-Maemo-Display-Name: tcpdump
 
 Package: terminfo-256color
 Version: 1.0-1maemo1
