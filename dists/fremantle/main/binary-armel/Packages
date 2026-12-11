@@ -3350,6 +3350,26 @@ Description: Modules for gothi: GPS data, A-GPS and a track recorder with GPX ex
  Upstream: https://github.com/n900-resurrection/nokia-n900-apps
 Xb-Maemo-Display-Name: gothi: GPS
 
+Package: gothi-gps
+Version: 0.3.1-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 52
+Depends: gothi (>= 0.11.0), python-location, python3.11
+Filename: pool/main/gothi-gps/gothi-gps_0.3.1-1maemo1_armel.deb
+Size: 12544
+MD5sum: 415aa3d79ddc19ad9b04c2260901e7c4
+SHA1: 750b4f1a34ec3774024cc5e8c438cb984eaada66
+SHA256: 60dbf78cfb0763bda5beeb0841066e9b713e7a6eafdc253be86fed1027baf7e0
+Section: user/utilities
+Priority: optional
+Description: Modules for gothi: GPS data, A-GPS and a track recorder with GPX export
+ Adds the entry GPS to the menu Modules of gothi (restart gothi after the installation): the screen shows whether the GPS has a fix, the satellites in view and in use and, with a fix, the position, altitude, speed and track. The GPS is switched on while the page is open and off when you leave it.
+ The entry GPS track records where you went (in the background, also when gothi is closed or the screen is off) into ~/MyDocs/gothi/tracks and exports the track as a GPX file; it lists the tracks with statistics.
+ It needs a view of the sky (it does not work in a flat). The GPS is started with the satellite method only, nothing is sent to a server. The system switch of the GPS (Settings, Location) is turned on for the time of the run and put back afterwards.
+ Upstream: https://github.com/n900-resurrection/nokia-n900-apps
+Xb-Maemo-Display-Name: gothi: GPS
+
 Package: gothi-ir
 Version: 0.1.2-1maemo1
 Architecture: armel
@@ -3391,6 +3411,25 @@ Description: Module for gothi: infrared remotes (Flipper .ir files)
  Protocols: NEC (also ext, 42, 42ext), Samsung32, SIRC (12, 15, 20 bits), RC5 and raw signals. The N900 can only send, it cannot learn a remote. The IR driver is loaded through pierogi and unloaded again when you leave the module.
  Upstream: https://github.com/n900-resurrection/nokia-n900-apps
 Xb-Maemo-Display-Name: gothi: infrared
+
+Package: gothi-net
+Version: 0.1.0-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 20
+Depends: gothi (>= 0.9.0), python3.11, arp-scan, iperf3, mtr
+Filename: pool/main/gothi-net/gothi-net_0.1.0-1maemo1_armel.deb
+Size: 3324
+MD5sum: 5299481eb7f17fd882ceff84d93487d0
+SHA1: a8eeb43d2557e18698bad04b8398067f60716cc5
+SHA256: b2dd8e1c5592341ae8e2e05c14f793c8db191f12ce8954271bd21324798a0aab
+Section: user/utilities
+Priority: optional
+Description: Modules for gothi: who is on the network, speed test, route
+ Adds three entries to gothi (restart gothi after the installation): Who is on the net (arp-scan of the Wi-Fi network), Speed test (iperf3 to a machine running iperf3 -s) and Route (mtr).
+ Installs one narrow sudo rule so that the normal user may run exactly 'arp-scan -I wlan0 --localnet --plain'.
+ Use it only on networks you manage or are allowed to test.
+Xb-Maemo-Display-Name: gothi: network tools
 
 Package: gothi-ssh
 Version: 0.1.0-1maemo1
@@ -3580,6 +3619,25 @@ Xb-Maemo-Icon-26:
  gw/P4sCAfgN0FnsxgUk6k2rgZXmUIGpvO9dvLjsb5uuv8QFptMEAGSsDcQE1P2uYrmKrVgb0kcgr
  qj7pMwO62K7mxE7Eix/9C0CuNGVfWYJw2veqX2AFUwOaYVeHssZesShk2XW2jNoyViguHEjHboER
  /p8rY62z+11bxvr3+Py/FBr/BVM9phaSK0hnAAAAAElFTkSuQmCC
+
+Package: gothi-wardrive
+Version: 0.1.0-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 16
+Depends: gothi (>= 0.12.0), gothi-gps (>= 0.3.1), python3.11
+Filename: pool/main/gothi-wardrive/gothi-wardrive_0.1.0-1maemo1_armel.deb
+Size: 6330
+MD5sum: 158df3a1a68785aa1c1a6d6707d9259a
+SHA1: 214107f8fc4ee45b8a56b6fd7f2203163c27e774
+SHA256: d618ca9659ff167ffd620acbac0ce8c8720ed6afbe9dd7136d30a7459b389955
+Section: user/utilities
+Priority: optional
+Description: Record Wi-Fi networks with their GPS position (passive; no screens yet)
+ A background session that scans for Wi-Fi networks every few seconds and stores each with the place where its signal was the strongest, in MyDocs/gothi/wardrive.
+ This version has no screens in gothi yet; as the user: python3 /opt/gothi/modules/wardrive/wardrive_run.py start, status, stop.
+ Passive only: nothing connects and nothing is uploaded. A list of network names with places is personal data: think before you share it.
+Xb-Maemo-Display-Name: gothi: wardriving
 
 Package: gpodder
 Version: 2.20.3-1maemo1
@@ -5479,6 +5537,24 @@ Xb-Maemo-Icon-26:
  pfVQIw5ZywwfWUaVK8vXWbzgcfP+f6o4xfCxx8hQlbEGU4160btSZ4s2SZ5CjiZJapLhw6tJlfvm
  7zqnOdpYsTr7n9HpbGOlG2ypNtZUHc42Vm/DyNdG3LcdJzjvuc00Go0H8xCjieITYJyWYAxoqUbj
  Vp23ynWeN7aI5QfHQEej8b/qoyhhjTBLzAAAAABJRU5ErkJggg==
+
+Package: n900-repository-keyring
+Version: 2026.12-1maemo1
+Architecture: armel
+Maintainer: elPytel
+Installed-Size: 4
+Depends: libc6 (>= 2.5)
+Filename: pool/main/n900-repository-keyring/n900-repository-keyring_2026.12-1maemo1_armel.deb
+Size: 1964
+MD5sum: cdb8889907ec1acb9e917eb0f3289696
+SHA1: 86915e10811a35e02b8791bd89bc8b5ca4dedaf1
+SHA256: 0cc3bf23f56ecc2e00fb339c13e82202801be9742783580293ccb25efd9c7905
+Section: user/system
+Priority: optional
+Description: The signing key of the N900 Resurrection apt repository
+ Adds the public key 3EDAD16B of the N900 Resurrection repository to apt, so that apt can check the signature of its package lists and installs without --force-yes.
+ Removing the package removes the key.
+Xb-Maemo-Display-Name: N900 repository key
 
 Package: nano
 Version: 9.3-1maemo1
